@@ -15,3 +15,4 @@ function Toolbar({ filters, selected, onSelectFilter }) {
 }
 
 export default Toolbar;
+
